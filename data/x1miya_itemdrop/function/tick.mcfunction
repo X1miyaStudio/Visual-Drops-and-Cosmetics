@@ -1,5 +1,6 @@
+execute unless score $loaded x1di.cfg matches 1 run return 0
 function x1miya_itemdrop:pickup/settle
-scoreboard players enable @a x1di.lock_key
+execute if score $allow_key_trigger x1di.cfg matches 1 run scoreboard players enable @a x1di.lock_key
 execute as @a[scores={x1di.lock_key=1..}] run function x1miya_itemdrop:tool/trigger_lock_key
 execute as @e[type=minecraft:item_display,tag=x1di.display] unless score @s x1di.glow = @s x1di.glow run function x1miya_itemdrop:pair/glow_clear
 execute as @e[type=minecraft:item_display,tag=x1di.display,scores={x1di.glow=1..}] run function x1miya_itemdrop:pair/glow_tick
