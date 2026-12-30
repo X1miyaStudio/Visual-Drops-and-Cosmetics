@@ -10,7 +10,6 @@
 </p>
 
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.20.5%20--%2026.3%2B-00FF88?style=for-the-badge&logo=minecraft&logoColor=white)](https://www.minecraft.net/)
-[![Modrinth](https://img.shields.io/badge/Modrinth-EN_%2B_RU-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/datapack/visual-drops-and-cosmetics)
 [![CurseForge](https://img.shields.io/badge/CurseForge-Download-F16436?style=for-the-badge&logo=curseforge&logoColor=white)](https://www.curseforge.com/minecraft/data-packs/visual-drops-cosmetics)
 [![Item Display](https://img.shields.io/badge/Engine-Item_Display_3D-blueviolet?style=for-the-badge)](https://github.com/X1miyaStudio/Visual-Drops-and-Cosmetics)
 [![Namespace](https://img.shields.io/badge/Namespace-x1miya__itemdrop-blue?style=for-the-badge)](https://github.com/X1miyaStudio/Visual-Drops-and-Cosmetics)
@@ -61,7 +60,7 @@
 * ✅ **Singleplayer & Multiplayer** — works on Vanilla, Fabric, Forge, NeoForge, Paper, and Purpur servers.
 
 #### Installation
-1. Download the build matching your language ([Modrinth (EN + RU)](https://modrinth.com/datapack/visual-drops-and-cosmetics) — `Visual_Drops_and_Cosmetics_v2_EN.zip` / `Visual_Drops_and_Cosmetics_v2_RU.zip`, or [CurseForge](https://www.curseforge.com/minecraft/data-packs/visual-drops-cosmetics)) and place the archive in `<world>/datapacks/`.
+1. Download the build matching your language ([CurseForge](https://www.curseforge.com/minecraft/data-packs/visual-drops-cosmetics) — `Visual_Drops_and_Cosmetics_v2_EN.zip` / `Visual_Drops_and_Cosmetics_v2_RU.zip`) and place the archive in `<world>/datapacks/`.
 2. Run `/reload` in-game.
 
 ---
@@ -71,7 +70,6 @@
 Minecraft Java Edition **1.20.5 – 26.3+** · Vanilla datapack · Namespace `x1miya_itemdrop` · All Rights Reserved  
 © 2026 **[X1miyaStudio](https://github.com/X1miyaStudio)**
 
-[![Modrinth](https://img.shields.io/badge/Modrinth-EN_%2B_RU-00AF5C?style=flat-square&logo=modrinth&logoColor=white)](https://modrinth.com/datapack/visual-drops-and-cosmetics)
 [![CurseForge](https://img.shields.io/badge/CurseForge-Download-F16436?style=flat-square&logo=curseforge&logoColor=white)](https://www.curseforge.com/minecraft/data-packs/visual-drops-cosmetics)
 [![Telegram](https://img.shields.io/badge/Telegram-@X1miyaStudio-blue?style=flat-square&logo=telegram)](https://t.me/X1miyaStudio)
 [![Discord](https://img.shields.io/badge/Discord-Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/pwk6X8ecNJ)

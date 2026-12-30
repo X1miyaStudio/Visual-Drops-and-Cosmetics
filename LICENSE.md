@@ -12,7 +12,7 @@ Users may:
 
 1. Download and use the project for personal purposes.
 2. Use the project on personal, public, or private servers.
-3. Include the project in Modrinth modpacks, CurseForge modpacks, and other Minecraft modpacks.
+3. Include the project in CurseForge modpacks and other free Minecraft modpacks.
 4. Showcase the project in videos, streams, reviews, and other media, provided they do not claim authorship.
 
 ## Modpack Conditions
@@ -53,7 +53,7 @@ Use in free modpacks is permitted under the conditions of this license.
 When using the project in modpacks, videos, articles, or reviews, the following attribution is recommended:
 
 **Author:** X1miyaStudio / X1miya  
-**Original page:** https://modrinth.com/project/visual-drops-and-cosmetics
+**Original page:** https://www.curseforge.com/minecraft/data-packs/visual-drops-cosmetics
 
 ## License Violations
 
